@@ -62,7 +62,7 @@ export function createProjectNavItems({selector = '#workDropdown ul.dropdown', c
 function projectNavItem(key: ProjectKey): HTMLElement {
   const card = PROJECT_CARD_DETAILS[key];
   const navItem = document.createElement('li');
-  navItem.innerHTML = `<a href="${key}"><div class="page-title">${card.title}</div><div class="stack-label">${card.techStack}</div></a>`;
+  navItem.innerHTML = `<a href="${key}"><span class="page-title">${card.title}</span><span class="stack-label">${card.techStack}</span></a>`;
 
   return navItem;
 }
